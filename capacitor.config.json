@@ -1,0 +1,6 @@
+{
+   "appId": "com.digonto.landlordapp",
+   "appName": "Landlord App",
+   "webDir": ".",
+   "bundledWebRuntime": false
+}
